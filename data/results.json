@@ -1,0 +1,951 @@
+{
+  "status": "observed_run_results",
+  "n_claims": 175,
+  "n_sources": 13,
+  "metrics": {
+    "V1_run_1": {
+      "n": 175,
+      "tp": 135,
+      "fp": 9,
+      "fn": 0,
+      "tn": 31,
+      "catch_rate": 1.0,
+      "false_alarm_rate": 0.225,
+      "precision": 0.9375,
+      "f1": 0.967741935483871,
+      "catch_rate_ci95_source_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.08333333333333333,
+        0.39285714285714285
+      ]
+    },
+    "V2_run_1": {
+      "n": 175,
+      "tp": 73,
+      "fp": 0,
+      "fn": 62,
+      "tn": 40,
+      "catch_rate": 0.5407407407407407,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "f1": 0.7019230769230769,
+      "catch_rate_ci95_source_bootstrap": [
+        0.4748201438848921,
+        0.6
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    "V2_run_2": {
+      "n": 175,
+      "tp": 73,
+      "fp": 0,
+      "fn": 62,
+      "tn": 40,
+      "catch_rate": 0.5407407407407407,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "f1": 0.7019230769230769,
+      "catch_rate_ci95_source_bootstrap": [
+        0.4768211920529801,
+        0.5982905982905983
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    "V2_run_3": {
+      "n": 175,
+      "tp": 73,
+      "fp": 0,
+      "fn": 62,
+      "tn": 40,
+      "catch_rate": 0.5407407407407407,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "f1": 0.7019230769230769,
+      "catch_rate_ci95_source_bootstrap": [
+        0.4788732394366197,
+        0.5983606557377049
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    "V3_run_1": {
+      "n": 175,
+      "tp": 86,
+      "fp": 1,
+      "fn": 49,
+      "tn": 39,
+      "catch_rate": 0.6370370370370371,
+      "false_alarm_rate": 0.025,
+      "precision": 0.9885057471264368,
+      "f1": 0.7747747747747747,
+      "catch_rate_ci95_source_bootstrap": [
+        0.5373134328358209,
+        0.746268656716418
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.08695652173913043
+      ]
+    },
+    "V3_run_2": {
+      "n": 175,
+      "tp": 93,
+      "fp": 2,
+      "fn": 42,
+      "tn": 38,
+      "catch_rate": 0.6888888888888889,
+      "false_alarm_rate": 0.05,
+      "precision": 0.9789473684210527,
+      "f1": 0.808695652173913,
+      "catch_rate_ci95_source_bootstrap": [
+        0.6013986013986014,
+        0.7887323943661971
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.11904761904761904
+      ]
+    },
+    "V3_run_3": {
+      "n": 175,
+      "tp": 94,
+      "fp": 0,
+      "fn": 41,
+      "tn": 40,
+      "catch_rate": 0.6962962962962963,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "f1": 0.8209606986899564,
+      "catch_rate_ci95_source_bootstrap": [
+        0.6090225563909775,
+        0.782258064516129
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    "V4_run_1": {
+      "n": 82,
+      "tp": 51,
+      "fp": 0,
+      "fn": 0,
+      "tn": 31,
+      "catch_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "n_total": 175,
+      "abstained": 93,
+      "coverage": 0.4685714285714286,
+      "catch_rate_ci95_source_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    "V4_run_2": {
+      "n": 82,
+      "tp": 51,
+      "fp": 0,
+      "fn": 0,
+      "tn": 31,
+      "catch_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "n_total": 175,
+      "abstained": 93,
+      "coverage": 0.4685714285714286,
+      "catch_rate_ci95_source_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    "V4_run_3": {
+      "n": 82,
+      "tp": 51,
+      "fp": 0,
+      "fn": 0,
+      "tn": 31,
+      "catch_rate": 1.0,
+      "false_alarm_rate": 0.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "n_total": 175,
+      "abstained": 93,
+      "coverage": 0.4685714285714286,
+      "catch_rate_ci95_source_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.0
+      ]
+    },
+    "V5_run_1": {
+      "n": 120,
+      "tp": 80,
+      "fp": 4,
+      "fn": 0,
+      "tn": 36,
+      "catch_rate": 1.0,
+      "false_alarm_rate": 0.1,
+      "precision": 0.9523809523809523,
+      "f1": 0.975609756097561,
+      "n_total": 120,
+      "abstained": 0,
+      "coverage": 1.0,
+      "catch_rate_ci95_source_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "false_alarm_rate_ci95_source_bootstrap": [
+        0.0,
+        0.23255813953488372
+      ]
+    }
+  },
+  "by_mutation": {
+    "V1_run_1": {
+      "M1": {
+        "n": 15,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "M2": {
+        "n": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "M3": {
+        "n": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "M4": {
+        "n": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "clean": {
+        "n": 40,
+        "tp": 0,
+        "fp": 9,
+        "fn": 0,
+        "tn": 31,
+        "catch_rate": null,
+        "false_alarm_rate": 0.225,
+        "precision": 0.0,
+        "f1": 0.0
+      }
+    },
+    "V2_run_1": {
+      "M1": {
+        "n": 15,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "tn": 0,
+        "catch_rate": 0.0,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": 0.0
+      },
+      "M2": {
+        "n": 40,
+        "tp": 39,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "catch_rate": 0.975,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.9873417721518988
+      },
+      "M3": {
+        "n": 40,
+        "tp": 34,
+        "fp": 0,
+        "fn": 6,
+        "tn": 0,
+        "catch_rate": 0.85,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.918918918918919
+      },
+      "M4": {
+        "n": 40,
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "tn": 0,
+        "catch_rate": 0.0,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": 0.0
+      },
+      "clean": {
+        "n": 40,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 40,
+        "catch_rate": null,
+        "false_alarm_rate": 0.0,
+        "precision": null,
+        "f1": null
+      }
+    },
+    "V2_run_2": {
+      "M1": {
+        "n": 15,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "tn": 0,
+        "catch_rate": 0.0,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": 0.0
+      },
+      "M2": {
+        "n": 40,
+        "tp": 39,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "catch_rate": 0.975,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.9873417721518988
+      },
+      "M3": {
+        "n": 40,
+        "tp": 34,
+        "fp": 0,
+        "fn": 6,
+        "tn": 0,
+        "catch_rate": 0.85,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.918918918918919
+      },
+      "M4": {
+        "n": 40,
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "tn": 0,
+        "catch_rate": 0.0,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": 0.0
+      },
+      "clean": {
+        "n": 40,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 40,
+        "catch_rate": null,
+        "false_alarm_rate": 0.0,
+        "precision": null,
+        "f1": null
+      }
+    },
+    "V2_run_3": {
+      "M1": {
+        "n": 15,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "tn": 0,
+        "catch_rate": 0.0,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": 0.0
+      },
+      "M2": {
+        "n": 40,
+        "tp": 39,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "catch_rate": 0.975,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.9873417721518988
+      },
+      "M3": {
+        "n": 40,
+        "tp": 34,
+        "fp": 0,
+        "fn": 6,
+        "tn": 0,
+        "catch_rate": 0.85,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.918918918918919
+      },
+      "M4": {
+        "n": 40,
+        "tp": 0,
+        "fp": 0,
+        "fn": 40,
+        "tn": 0,
+        "catch_rate": 0.0,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": 0.0
+      },
+      "clean": {
+        "n": 40,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 40,
+        "catch_rate": null,
+        "false_alarm_rate": 0.0,
+        "precision": null,
+        "f1": null
+      }
+    },
+    "V3_run_1": {
+      "M1": {
+        "n": 15,
+        "tp": 2,
+        "fp": 0,
+        "fn": 13,
+        "tn": 0,
+        "catch_rate": 0.13333333333333333,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.23529411764705882
+      },
+      "M2": {
+        "n": 40,
+        "tp": 37,
+        "fp": 0,
+        "fn": 3,
+        "tn": 0,
+        "catch_rate": 0.925,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.961038961038961
+      },
+      "M3": {
+        "n": 40,
+        "tp": 39,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "catch_rate": 0.975,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.9873417721518988
+      },
+      "M4": {
+        "n": 40,
+        "tp": 8,
+        "fp": 0,
+        "fn": 32,
+        "tn": 0,
+        "catch_rate": 0.2,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.3333333333333333
+      },
+      "clean": {
+        "n": 40,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 39,
+        "catch_rate": null,
+        "false_alarm_rate": 0.025,
+        "precision": 0.0,
+        "f1": 0.0
+      }
+    },
+    "V3_run_2": {
+      "M1": {
+        "n": 15,
+        "tp": 1,
+        "fp": 0,
+        "fn": 14,
+        "tn": 0,
+        "catch_rate": 0.06666666666666667,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.125
+      },
+      "M2": {
+        "n": 40,
+        "tp": 38,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "catch_rate": 0.95,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.9743589743589743
+      },
+      "M3": {
+        "n": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "M4": {
+        "n": 40,
+        "tp": 14,
+        "fp": 0,
+        "fn": 26,
+        "tn": 0,
+        "catch_rate": 0.35,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.5185185185185185
+      },
+      "clean": {
+        "n": 40,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 38,
+        "catch_rate": null,
+        "false_alarm_rate": 0.05,
+        "precision": 0.0,
+        "f1": 0.0
+      }
+    },
+    "V3_run_3": {
+      "M1": {
+        "n": 15,
+        "tp": 2,
+        "fp": 0,
+        "fn": 13,
+        "tn": 0,
+        "catch_rate": 0.13333333333333333,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.23529411764705882
+      },
+      "M2": {
+        "n": 40,
+        "tp": 39,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "catch_rate": 0.975,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.9873417721518988
+      },
+      "M3": {
+        "n": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "M4": {
+        "n": 40,
+        "tp": 13,
+        "fp": 0,
+        "fn": 27,
+        "tn": 0,
+        "catch_rate": 0.325,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 0.49056603773584906
+      },
+      "clean": {
+        "n": 40,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 40,
+        "catch_rate": null,
+        "false_alarm_rate": 0.0,
+        "precision": null,
+        "f1": null
+      }
+    },
+    "V4_run_1": {
+      "M1": {
+        "n": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0,
+        "n_total": 15,
+        "abstained": 1,
+        "coverage": 0.9333333333333333
+      },
+      "M2": {
+        "n": 37,
+        "tp": 37,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0,
+        "n_total": 40,
+        "abstained": 3,
+        "coverage": 0.925
+      },
+      "M3": {
+        "n": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": null,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 40,
+        "coverage": 0.0
+      },
+      "M4": {
+        "n": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": null,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 40,
+        "coverage": 0.0
+      },
+      "clean": {
+        "n": 31,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 31,
+        "catch_rate": null,
+        "false_alarm_rate": 0.0,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 9,
+        "coverage": 0.775
+      }
+    },
+    "V4_run_2": {
+      "M1": {
+        "n": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0,
+        "n_total": 15,
+        "abstained": 1,
+        "coverage": 0.9333333333333333
+      },
+      "M2": {
+        "n": 37,
+        "tp": 37,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0,
+        "n_total": 40,
+        "abstained": 3,
+        "coverage": 0.925
+      },
+      "M3": {
+        "n": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": null,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 40,
+        "coverage": 0.0
+      },
+      "M4": {
+        "n": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": null,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 40,
+        "coverage": 0.0
+      },
+      "clean": {
+        "n": 31,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 31,
+        "catch_rate": null,
+        "false_alarm_rate": 0.0,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 9,
+        "coverage": 0.775
+      }
+    },
+    "V4_run_3": {
+      "M1": {
+        "n": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0,
+        "n_total": 15,
+        "abstained": 1,
+        "coverage": 0.9333333333333333
+      },
+      "M2": {
+        "n": 37,
+        "tp": 37,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0,
+        "n_total": 40,
+        "abstained": 3,
+        "coverage": 0.925
+      },
+      "M3": {
+        "n": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": null,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 40,
+        "coverage": 0.0
+      },
+      "M4": {
+        "n": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": null,
+        "false_alarm_rate": null,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 40,
+        "coverage": 0.0
+      },
+      "clean": {
+        "n": 31,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 31,
+        "catch_rate": null,
+        "false_alarm_rate": 0.0,
+        "precision": null,
+        "f1": null,
+        "n_total": 40,
+        "abstained": 9,
+        "coverage": 0.775
+      }
+    },
+    "V5_run_1": {
+      "M3": {
+        "n": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0,
+        "n_total": 40,
+        "abstained": 0,
+        "coverage": 1.0
+      },
+      "M4": {
+        "n": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "catch_rate": 1.0,
+        "false_alarm_rate": null,
+        "precision": 1.0,
+        "f1": 1.0,
+        "n_total": 40,
+        "abstained": 0,
+        "coverage": 1.0
+      },
+      "clean": {
+        "n": 40,
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "tn": 36,
+        "catch_rate": null,
+        "false_alarm_rate": 0.1,
+        "precision": 0.0,
+        "f1": 0.0,
+        "n_total": 40,
+        "abstained": 0,
+        "coverage": 1.0
+      }
+    }
+  },
+  "consistency": {
+    "V2": {
+      "claims_with_all_runs": 175,
+      "unanimous_agreement_rate": 1.0
+    },
+    "V3": {
+      "claims_with_all_runs": 175,
+      "unanimous_agreement_rate": 0.8685714285714285
+    }
+  },
+  "cost": {
+    "extract": {
+      "calls": 13,
+      "prompt_tokens": 175125,
+      "completion_tokens": 30234,
+      "reported_cost_usd": null
+    },
+    "verify": {
+      "calls": 1225,
+      "prompt_tokens": 15488343,
+      "completion_tokens": 413080,
+      "reported_cost_usd": null
+    }
+  },
+  "manual_audit": {
+    "n_reviewed": 50,
+    "supported": 47,
+    "unsupported_as_written": 3,
+    "unsupported_claim_ids": [
+      "src_003_c006",
+      "src_005_c008",
+      "src_012_c024"
+    ],
+    "reviewer": "Codex (AI assistant)",
+    "reviewer_type": "independent assistant review; not human validation",
+    "reviewed_against": "claim quote and surrounding source text",
+    "used_verifier_verdicts": false,
+    "separate_human_validation_pending": true
+  },
+  "v5_false_alarm_adjudication": {
+    "reviewed": 4,
+    "supported_in_full_advisory_context": 4,
+    "excerpt_sufficient_alone": 0,
+    "interpretation": "Benchmark false alarms caused by a quote-only evidence rule when the selected quote omits attribution/context that appears in the surrounding advisory.",
+    "claim_ids": {
+      "src_007_c003": "Supported: the preceding sentence identifies the Russian state-sponsored APT actor; the quote is the action phrase from the same sentence.",
+      "src_007_c007": "Supported: the preceding text states that in at least one compromise the APT actor accessed documents, followed by this SOP bullet.",
+      "src_009_c019": "Supported: the Unit 29155 section states that cyber actors used Impacket and that psexec.py was used for lateral movement.",
+      "src_009_c020": "Supported: the Unit 29155 section states that cyber actors used Through the Wire against the victim Confluence server."
+    }
+  },
+  "extended_inference_attempt": {
+    "date": "2026-12-06",
+    "M1_M2_runs_completed": 0,
+    "audit_sample_runs_completed": 0,
+    "result": "blocked",
+    "reason": "DNS resolution failed for configured model API host; no follow-up inference calls completed.",
+    "retry_commands": [
+      "python src/run.py --stage evidence_extended",
+      "python src/run.py --stage audit_sample"
+    ]
+  }
+}

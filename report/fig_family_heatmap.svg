@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="259.2pt" viewBox="0 0 518.4 259.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 259.2 
+L 518.4 259.2 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 106.28 249.48 
+L 508.68 249.48 
+L 508.68 41.732 
+L 106.28 41.732 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 108.579429 43.393984 
+L 180.62819 43.393984 
+L 180.62819 81.619616 
+L 108.579429 81.619616 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 185.227048 43.393984 
+L 257.27581 43.393984 
+L 257.27581 81.619616 
+L 185.227048 81.619616 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 261.874667 43.393984 
+L 333.923429 43.393984 
+L 333.923429 81.619616 
+L 261.874667 81.619616 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 338.522286 43.393984 
+L 410.571048 43.393984 
+L 410.571048 81.619616 
+L 338.522286 81.619616 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 434.33181 43.393984 
+L 506.380571 43.393984 
+L 506.380571 81.619616 
+L 434.33181 81.619616 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #b1d4fa; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 108.579429 84.943584 
+L 180.62819 84.943584 
+L 180.62819 123.169216 
+L 108.579429 123.169216 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #f4f8fd; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 185.227048 84.943584 
+L 257.27581 84.943584 
+L 257.27581 123.169216 
+L 185.227048 123.169216 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0f4186; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 261.874667 84.943584 
+L 333.923429 84.943584 
+L 333.923429 123.169216 
+L 261.874667 123.169216 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #1858ad; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 338.522286 84.943584 
+L 410.571048 84.943584 
+L 410.571048 123.169216 
+L 338.522286 123.169216 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #f4f8fd; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 434.33181 84.943584 
+L 506.380571 84.943584 
+L 506.380571 123.169216 
+L 434.33181 123.169216 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #f4f8fd; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 108.579429 126.493184 
+L 180.62819 126.493184 
+L 180.62819 164.718816 
+L 108.579429 164.718816 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #d5e8fd; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 185.227048 126.493184 
+L 257.27581 126.493184 
+L 257.27581 164.718816 
+L 185.227048 164.718816 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #11468d; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 261.874667 126.493184 
+L 333.923429 126.493184 
+L 333.923429 164.718816 
+L 261.874667 164.718816 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3e81; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 338.522286 126.493184 
+L 410.571048 126.493184 
+L 410.571048 164.718816 
+L 338.522286 164.718816 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #9bc7f7; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 434.33181 126.493184 
+L 506.380571 126.493184 
+L 506.380571 164.718816 
+L 434.33181 164.718816 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #edf5fd; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 108.579429 168.042784 
+L 180.62819 168.042784 
+L 180.62819 206.268416 
+L 108.579429 206.268416 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 185.227048 168.042784 
+L 257.27581 168.042784 
+L 257.27581 206.268416 
+L 185.227048 206.268416 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 261.874667 168.042784 
+L 333.923429 168.042784 
+L 333.923429 206.268416 
+L 261.874667 206.268416 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #e6e8ec; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 338.522286 168.042784 
+L 410.571048 168.042784 
+L 410.571048 206.268416 
+L 338.522286 206.268416 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #e6e8ec; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 434.33181 168.042784 
+L 506.380571 168.042784 
+L 506.380571 206.268416 
+L 434.33181 206.268416 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #f4f8fd; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 108.579429 209.592384 
+L 180.62819 209.592384 
+L 180.62819 247.818016 
+L 108.579429 247.818016 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: url(#h38983d2027); stroke: #c9ced6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 185.227048 209.592384 
+L 257.27581 209.592384 
+L 257.27581 247.818016 
+L 185.227048 247.818016 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: url(#h38983d2027); stroke: #c9ced6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 261.874667 209.592384 
+L 333.923429 209.592384 
+L 333.923429 247.818016 
+L 261.874667 247.818016 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 338.522286 209.592384 
+L 410.571048 209.592384 
+L 410.571048 247.818016 
+L 338.522286 247.818016 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 434.33181 209.592384 
+L 506.380571 209.592384 
+L 506.380571 247.818016 
+L 434.33181 247.818016 
+z
+" clip-path="url(#pd8aed3bdb4)" style="fill: #d9eafd; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(138.914435 18.8775)">M1</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(125.74631 27.6835)">confidence</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(127.189435 36.4895)">escalation</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(215.562054 18.8775)">M2</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(212.420804 27.6835)">actor</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(200.670179 36.4895)">substitution</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(292.209673 18.8775)">M3</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(280.413423 27.6835)">fabricated</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(288.469048 36.4895)">claim</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(368.857292 18.8775)">M4</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(357.789792 27.6835)">unrelated</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(364.690417 36.4895)">quote</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(460.43619 18.8775)">Clean</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(456.39744 27.6835)">controls</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(447.82244 36.4895)">(false alarm)</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: end" x="102.78" y="65.449925" transform="rotate(-0 102.78 65.449925)">V1 deterministic</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(22.58875 103.18515)">V2 Gemma self-verifier</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(74.08875 111.99115)">(3 runs)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(9.8375 144.7685)">V3 DeepSeek cross-verifier</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(74.08875 153.5745)">(3 runs)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(19.93875 186.28435)">V4 consensus + abstain</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(48.71125 195.09035)">(decided cases)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(44.27 227.83395)">V5 evidence-first</text>
+      <text style="font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(77.2875 236.63995)">(1 run)</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="144.60381" y="60.941684" transform="rotate(-0 144.60381 60.941684)">100%</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="144.60381" y="70.981237" transform="rotate(-0 144.60381 70.981237)">15/15</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="221.251429" y="60.941684" transform="rotate(-0 221.251429 60.941684)">100%</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="221.251429" y="70.981237" transform="rotate(-0 221.251429 70.981237)">40/40</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="297.899048" y="60.941684" transform="rotate(-0 297.899048 60.941684)">100%</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="297.899048" y="70.981237" transform="rotate(-0 297.899048 70.981237)">40/40</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="374.546667" y="60.941684" transform="rotate(-0 374.546667 60.941684)">100%</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="374.546667" y="70.981237" transform="rotate(-0 374.546667 70.981237)">40/40</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="60.941684" transform="rotate(-0 470.35619 60.941684)">22%</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="70.981237" transform="rotate(-0 470.35619 70.981237)">9/40</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="144.60381" y="102.491284" transform="rotate(-0 144.60381 102.491284)">0%</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="144.60381" y="112.530837" transform="rotate(-0 144.60381 112.530837)">0/45</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="221.251429" y="102.491284" transform="rotate(-0 221.251429 102.491284)">98%</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="221.251429" y="112.530837" transform="rotate(-0 221.251429 112.530837)">117/120</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="297.899048" y="102.491284" transform="rotate(-0 297.899048 102.491284)">85%</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="297.899048" y="112.530837" transform="rotate(-0 297.899048 112.530837)">102/120</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="374.546667" y="102.491284" transform="rotate(-0 374.546667 102.491284)">0%</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="374.546667" y="112.530837" transform="rotate(-0 374.546667 112.530837)">0/120</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="102.491284" transform="rotate(-0 470.35619 102.491284)">0%</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="112.530837" transform="rotate(-0 470.35619 112.530837)">0/120</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="144.60381" y="144.040884" transform="rotate(-0 144.60381 144.040884)">11%</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="144.60381" y="154.080437" transform="rotate(-0 144.60381 154.080437)">5/45</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="221.251429" y="144.040884" transform="rotate(-0 221.251429 144.040884)">95%</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="221.251429" y="154.080437" transform="rotate(-0 221.251429 154.080437)">114/120</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="297.899048" y="144.040884" transform="rotate(-0 297.899048 144.040884)">99%</text>
+   </g>
+   <g id="text_36">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="297.899048" y="154.080437" transform="rotate(-0 297.899048 154.080437)">119/120</text>
+   </g>
+   <g id="text_37">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="374.546667" y="144.040884" transform="rotate(-0 374.546667 144.040884)">29%</text>
+   </g>
+   <g id="text_38">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="374.546667" y="154.080437" transform="rotate(-0 374.546667 154.080437)">35/120</text>
+   </g>
+   <g id="text_39">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="144.040884" transform="rotate(-0 470.35619 144.040884)">2%</text>
+   </g>
+   <g id="text_40">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="154.080437" transform="rotate(-0 470.35619 154.080437)">3/120</text>
+   </g>
+   <g id="text_41">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="144.60381" y="181.435524" transform="rotate(-0 144.60381 181.435524)">100%</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(135.135216 191.475077)">14/14</text>
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(127.01795 199.43785)">1 abstained</text>
+   </g>
+   <g id="text_43">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="221.251429" y="181.435524" transform="rotate(-0 221.251429 181.435524)">100%</text>
+   </g>
+   <g id="text_44">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(211.782835 191.475077)">37/37</text>
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(203.665569 199.43785)">3 abstained</text>
+   </g>
+   <g id="text_45">
+    <text style="fill: #2b2f36; font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(288.054048 184.824475)">all 40</text>
+    <text style="fill: #2b2f36; font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(281.136548 193.630475)">abstained</text>
+   </g>
+   <g id="text_46">
+    <text style="fill: #2b2f36; font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(364.701667 184.824475)">all 40</text>
+    <text style="fill: #2b2f36; font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(357.784167 193.630475)">abstained</text>
+   </g>
+   <g id="text_47">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="181.435524" transform="rotate(-0 470.35619 181.435524)">0%</text>
+   </g>
+   <g id="text_48">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(462.833925 191.475077)">0/31</text>
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif" transform="translate(452.770331 199.43785)">9 abstained</text>
+   </g>
+   <g id="text_49">
+    <text style="fill: #5b6370; font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="144.60381" y="230.777075" transform="rotate(-0 144.60381 230.777075)">not run</text>
+   </g>
+   <g id="text_50">
+    <text style="fill: #5b6370; font: 8px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="221.251429" y="230.777075" transform="rotate(-0 221.251429 230.777075)">not run</text>
+   </g>
+   <g id="text_51">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="297.899048" y="227.140084" transform="rotate(-0 297.899048 227.140084)">100%</text>
+   </g>
+   <g id="text_52">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="297.899048" y="237.179637" transform="rotate(-0 297.899048 237.179637)">40/40</text>
+   </g>
+   <g id="text_53">
+    <text style="fill: #ffffff; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="374.546667" y="227.140084" transform="rotate(-0 374.546667 227.140084)">100%</text>
+   </g>
+   <g id="text_54">
+    <text style="fill: #ffffff; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="374.546667" y="237.179637" transform="rotate(-0 374.546667 237.179637)">40/40</text>
+   </g>
+   <g id="text_55">
+    <text style="fill: #1d2128; font: 700 10px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="227.140084" transform="rotate(-0 470.35619 227.140084)">10%</text>
+   </g>
+   <g id="text_56">
+    <text style="fill: #1d2128; font: 7px 'Charter', 'Georgia', 'DejaVu Serif', serif; text-anchor: middle" x="470.35619" y="237.179637" transform="rotate(-0 470.35619 237.179637)">4/40</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd8aed3bdb4">
+   <rect x="106.28" y="41.732" width="402.4" height="207.748"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h38983d2027" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -33 39 
+L 39 -33 
+M -30 42 
+L 42 -30 
+M -27 45 
+L 45 -27 
+M -24 48 
+L 48 -24 
+M -21 51 
+L 51 -21 
+M -18 54 
+L 54 -18 
+M -15 57 
+L 57 -15 
+M -12 60 
+L 60 -12 
+M -9 63 
+L 63 -9 
+M -6 66 
+L 66 -6 
+M -3 69 
+L 69 -3 
+M 0 72 
+L 72 0 
+M 3 75 
+L 75 3 
+M 6 78 
+L 78 6 
+M 9 81 
+L 81 9 
+M 12 84 
+L 84 12 
+M 15 87 
+L 87 15 
+M 18 90 
+L 90 18 
+M 21 93 
+L 93 21 
+M 24 96 
+L 96 24 
+M 27 99 
+L 99 27 
+M 30 102 
+L 102 30 
+M 33 105 
+L 105 33 
+M 36 108 
+L 108 36 
+" style="fill: #c9ced6; stroke: #c9ced6; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TAMPERPROOF: Quoted Is Not Supported. Stress-Testing Evidence Checks for AI-Extracted Threat-Intelligence Claims</title>
+<style>
+@page { size: Letter; margin: 1in 1in 0.9in 1in; }
+:root { --ink:#1d2128; --muted:#4a515c; --rule:#c9ced6; --head:#eef1f5; --accent:#2370cd; --box:#edf3fb; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Charter", "Iowan Old Style", Georgia, serif; font-size: 10.3pt; line-height: 1.43; color: var(--ink); margin: 0; }
+p { margin: 0 0 0.62em 0; text-align: justify; hyphens: auto; }
+h1, h2, h3 { font-family: "Iowan Old Style", "Charter", Georgia, serif; font-weight: normal; color: var(--ink); }
+h2 { font-size: 17pt; margin: 1.05em 0 0.4em; page-break-after: avoid; break-after: avoid; }
+h3 { font-size: 12pt; font-weight: bold; margin: 0.9em 0 0.3em; page-break-after: avoid; break-after: avoid; }
+b.lead { font-weight: bold; }
+.page1 { height: 9.05in; display: flex; flex-direction: column; page-break-after: always; break-after: page; }
+.title-block { border-top: 4px solid #111; border-bottom: 1.5px solid #111; margin-top: 0.15in; padding: 0.32in 0 0.3in; text-align: center; }
+.title-block h1 { font-size: 21pt; line-height: 1.22; margin: 0; }
+.title-block h1 sup { font-size: 0.5em; }
+.authors { display: flex; justify-content: space-between; margin-top: 0.22in; text-align: center; font-size: 9.6pt; line-height: 1.35; }
+.authors div { flex: 1 1 0; padding: 0; white-space: nowrap; }
+.authors b { display: block; font-size: 10.6pt; margin-bottom: 2px; }
+.with { text-align: center; margin-top: 0.12in; font-size: 10pt; line-height: 1.3; }
+.with b { display: block; font-size: 10.6pt; }
+.abstract { margin: 0.16in auto 0; width: 82%; }
+.abstract h2 { text-align: center; font-size: 13.5pt; margin: 0 0 0.35em; }
+.abstract p { font-size: 9.8pt; line-height: 1.42; }
+.footnote { margin-top: auto; border-top: 1px solid #555; width: 2.6in; padding-top: 4px; font-size: 8.8pt; }
+.footnote-wrap { margin-top: auto; }
+.toc-box, .findings { background: var(--box); border-left: 4px solid var(--accent); padding: 9px 13px 6px; margin: 0.6em 0 0.9em; font-size: 9.9pt; line-height: 1.4; }
+.findings p, .toc-box p { text-align: left; margin-bottom: 0.4em; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; line-height: 1.3; margin: 0.25em 0 0.7em; page-break-inside: avoid; break-inside: avoid; }
+th { background: var(--head); text-align: left; font-weight: bold; }
+th, td { border: 1px solid var(--rule); padding: 5px 7px; vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+.caption { font-size: 9.3pt; font-style: italic; line-height: 1.35; margin: 0.25em 0 0.8em; text-align: justify; }
+.caption b { font-style: normal; }
+.tcap { font-size: 9.3pt; font-style: italic; margin: 0.6em 0 0.2em; page-break-after: avoid; break-after: avoid; }
+figure { margin: 0.6em 0 0.4em; page-break-inside: avoid; break-inside: avoid; }
+figure img { width: 100%; display: block; }
+.flow { width: 99%; display: flex; align-items: stretch; gap: 0; margin: 0.4em 0 0.3em; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 7.6pt; line-height: 1.3; }
+.flow .box { flex: 1 1 0; min-width: 0; border: 1px solid #b9c0ca; border-radius: 6px; padding: 6px 7px; background: #fff; }
+.flow .box h4 { margin: 0 0 4px; font-size: 8.2pt; text-align: center; }
+.flow .arrow { width: 16px; display: flex; align-items: center; justify-content: center; color: #6b7380; font-size: 11pt; }
+.flow .tag { display: inline-block; border-radius: 3px; padding: 0 4px; margin: 1px 0; border: 1px solid #b9c0ca; }
+.flow .m { border-color: #2370cd; color: #1757ac; }
+.flow .c { border-color: #6b7380; color: #2b2f36; }
+.flow ul { margin: 0; padding-left: 12px; }
+.flow-note { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 7.4pt; color: #5b6370; text-align: center; margin-top: 3px; }
+ul.tight, ol.tight { margin: 0.2em 0 0.65em; padding-left: 1.3em; }
+ul.tight li, ol.tight li { margin-bottom: 0.25em; text-align: justify; }
+code, .mono { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 8.6pt; }
+.refs p { text-align: left; padding-left: 2.1em; text-indent: -2.1em; font-size: 9.2pt; line-height: 1.35; margin-bottom: 0.42em; }
+.prompt { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 7.9pt; line-height: 1.38; background: #f6f7f9; border: 1px solid var(--rule); padding: 7px 9px; white-space: pre-wrap; margin: 0.2em 0 0.7em; page-break-inside: avoid; break-inside: avoid; }
+.newpage { page-break-before: always; break-before: page; }
+a { color: #1b5fb8; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page1">
+  <div class="title-block">
+    <h1>TAMPERPROOF: Quoted Is Not Supported.<br>Stress-Testing Evidence Checks for<br>AI-Extracted Threat-Intelligence Claims<sup>1</sup></h1>
+  </div>
+
+  <div class="authors">
+    <div><b>Venkateshwaran Mohan</b>Faculty of Computer Science<br>Dalhousie University<br>Halifax, Canada</div>
+    <div><b>Sreemathi Gayathri S</b>Department of Civil Engineering<br>University of Waterloo<br>Waterloo, Canada</div>
+    <div><b>Vikhas SG</b>Computer Science and Engineering<br>University of California, Davis<br>Davis, USA</div>
+  </div>
+  <div class="with"><b>With</b>Apart Research</div>
+
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>Language models increasingly condense long threat advisories into short, cited claims. A claim can keep an authentic quotation and still lose its support: the actor is swapped, a hedge disappears, or the quote comes from the wrong paragraph. We built TAMPERPROOF, a stress test for evidence-grounding verifiers built on 13 public CISA joint advisories. From 284 model-extracted claims we formed a 175-record benchmark: 40 clean controls and 135 controlled mutations covering confidence escalation (15), actor substitution (40), fabricated claims with unrelated quotes (40), and genuine claims with unrelated quotes (40). We compared five verifiers. Rule-based checks flagged every mutation but also 22.5% of clean controls. When the extraction model verified its own claims, it raised no false alarms but caught only 54.1% of mutations, missing every confidence escalation and every mismatched quote in all three runs. A cross-family model caught 67.4% on average. A consensus verifier that abstains made no errors on the 82 cases it decided but deferred 53.1% of the benchmark, including every unrelated-quote case. An evidence-first verifier, which must return a supporting span that code confirms appears verbatim in the quote, flagged all 80 fabricated or mismatched-quote cases it was given and 4 of 40 clean controls. Full-source review showed that those four claims were true, but their quotes omitted the actor or the action. Verifiers should therefore score claim truth and citation sufficiency separately, and their output should route claims to analysts rather than attribute threats automatically.</p>
+  </div>
+
+  <div class="footnote-wrap"><div class="footnote"><sup>1</sup> Research conducted at the <a href="https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026">Threat Intelligence &amp; Threat Modelling Hackathon</a> (Apart Research with SL5), December 2026. Track 1: Threat Intelligence.</div></div>
+</div>
+
+<!-- ============ BODY ============ -->
+<div class="toc-box">
+<p><b>Theory of change.</b> Defenders of frontier AI infrastructure, especially those planning against state-level operations as in the SL5 threat model [19, 20], decide which actors, techniques and controls to prioritise from threat intelligence. More and more of that intelligence is summarised by language models. If an AI pipeline gets an attribution or confidence level wrong but backs it with a real quotation, the error looks well sourced and travels into prioritisation decisions. TAMPERPROOF measures whether automatic checks catch such errors, and what each design gives up in coverage and false alarms. That tells a security team which claims a verifier can clear and which must go to a human analyst.</p>
+</div>
+
+<h2>1. Introduction</h2>
+<p>A threat-intelligence claim compresses an actor, an action, a target and a confidence judgment into one sentence, such as "Volt Typhoon used valid accounts to move laterally." Security teams act on such sentences. When a model extracts or summarises an advisory, it can keep the words and lose the support. The actor can drift from one cluster to another. "Likely" can become "confirmed." A genuine passage can be attached to the wrong claim. Public advisories contain every one of these evidence-sensitive elements, including actor-specific procedures and explicitly qualified assessments [1, 6, 7, 9, 13].</p>
+<p>Two questions are easy to merge, and they should be kept separate. <b>Claim support:</b> is the claim true somewhere in the source? <b>Evidence sufficiency:</b> does the cited passage on its own support every material detail? A short quote can be authentic and incomplete. A verifier that reads the whole advisory can correctly call a claim true while the citation attached to it supports nothing. A strict quote-only verifier can flag a true claim because its excerpt leaves out the actor. Each looks like an error under a label that measures only the other question.</p>
+<p>We ask: <b>RQ1</b>, which verifier designs catch which kinds of claim tampering, and at what false-alarm cost? <b>RQ2</b>, does checking with the same model that extracted the claims miss errors that a different model family or deterministic checks catch? <b>RQ3</b>, does requiring verbatim evidence close the gap, and what do its remaining false alarms show?</p>
+
+<div class="findings">
+<p><b>Key findings.</b></p>
+<p><b>1. Self-verification looks safe but misses the subtle failures.</b> The extraction model, checking its own claims, raised no false alarms. It caught 0 of 15 confidence escalations and 0 of 40 mismatched quotes, identically in all three runs.</p>
+<p><b>2. Abstention trades coverage for accuracy.</b> Consensus with abstention made no errors on the 82 cases it decided but deferred 93 of 175 records, including every unrelated-quote case. Every catch it made came from its deterministic rules.</p>
+<p><b>3. Requiring verbatim evidence closes the quote gap and exposes a second question.</b> The evidence-first verifier caught 80 of 80 fabricated or mismatched-quote cases. Its four clean-control flags were true claims backed by insufficient quotes, so claim truth and citation sufficiency need separate scores.</p>
+</div>
+
+<p>Our main contributions are:</p>
+<ol class="tight">
+<li><b>A tamper benchmark for cited threat-intelligence claims:</b> 175 records built from 284 claims extracted from 13 public CISA advisories, with four mutation families whose labels are known by construction.</li>
+<li><b>A comparison of five verifier designs</b> (rules, same-model, cross-family, consensus with abstention, evidence-first), reported by mutation family, with coverage and advisory-level confidence intervals.</li>
+<li><b>An adjudication of every evidence-first false alarm against the full source.</b> It shows that claim truth and citation sufficiency are separate properties that need separate scores.</li>
+</ol>
+<p>The prototype is meant to route uncertain claims to analysts. It does not replace source review, and it should not make operational attribution decisions.</p>
+
+<h2>2. Related Work</h2>
+<p><b class="lead">Claim verification and attribution.</b> FEVER established evidence-based claim verification with annotated supporting and refuting sentences [14]. FActScore splits generated text into atomic facts before measuring support, because one sentence can mix supported and unsupported details [15]. ALCE scores answer correctness separately from citation quality [16]. RAGTruth annotates unsupported and contradictory spans in retrieval-augmented outputs [17]. TAMPERPROOF applies these ideas to cyber advisories and adds controlled changes to confidence, actor identity and quote relevance. Its contribution is the stress-test design and the coverage-versus-evidence trade-off it reveals. It does not propose a new general fact-checking model.</p>
+<p><b class="lead">LLMs for threat intelligence and self-evaluation.</b> CTIBench evaluates LLMs on cyber-threat-intelligence tasks such as ATT&amp;CK technique extraction and threat-actor attribution [18]. Our work asks a narrower question that comes after extraction: is each cited claim actually backed by its evidence? Work on self-correction and self-preference finds that models judging their own outputs are unreliable and tend to favour them [21, 22]. Our V2 condition tests this directly, since the verifier is the same model that extracted the claims.</p>
+
+<h2>3. Methods</h2>
+<p>We extract claims from public advisories, apply controlled mutations whose labels are known by construction, and run five verifiers that do not see those labels (Figure 1).</p>
+
+<figure>
+<div class="flow">
+  <div class="box"><h4>1. Sources</h4>13 CISA joint advisories, 2020–2025<br><br>PRC, Iran, DPRK, Russia, and criminal groups<br><br>SHA-256 hashed, retrieved 4 Dec 2026</div>
+  <div class="arrow">&#10140;</div>
+  <div class="box"><h4>2. Extract</h4>gemma-4-26b-a4b-it<br><br>≤25 atomic claims per advisory: claim, actor, ATT&amp;CK IDs, confidence words, verbatim quote<br><br><b>284 claims</b></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box"><h4>3. Mutate (seed 417)</h4>
+    <span class="tag c">Clean 40</span><br>
+    <span class="tag m">M1 confidence ↑ 15</span><br>
+    <span class="tag m">M2 actor swap 40</span><br>
+    <span class="tag m">M3 fabricated + unrelated quote 40</span><br>
+    <span class="tag m">M4 unrelated quote 40</span><br>
+    Disjoint parents · <b>175 records</b></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box"><h4>4. Verify (labels hidden)</h4>
+    <ul><li>V1 rules</li><li>V2 same model (Gemma) ×3</li><li>V3 cross-family (DeepSeek) ×3</li><li>V4 consensus + abstain</li><li>V5 evidence-first</li></ul></div>
+  <div class="arrow">&#10140;</div>
+  <div class="box"><h4>5. Score</h4>Catch rate, false-alarm rate, coverage<br><br>Advisory-level bootstrap CIs<br><br>Full-source adjudication of V5 flags; 50-claim audit</div>
+</div>
+</figure>
+<p class="caption"><b>Figure 1.</b> Pipeline. Claims are extracted from public advisories and mutated under a fixed seed. Each mutated claim comes from a different parent claim, and no parent is reused across families. Verifiers receive the claim, actor, ATT&amp;CK IDs, quote and, for model verifiers, the full advisory text, but never the mutation label.</p>
+
+<p><b class="lead">Corpus.</b> We used 13 public CISA joint advisories published or updated from 2020 through 2025 [1–13]. They cover PRC actors (Volt Typhoon and the AA25-239A cluster), Iranian actors (Pioneer Kitten and the AA21-321A group), the DPRK group Andariel, Russian actors (APT28, GRU Unit 29155 and two state-sponsored clusters), and four criminal operations (Black Basta, BianLian, Scattered Spider and LummaC2 distributors). Advisories were downloaded from official URLs and converted to text with <span class="mono">pypdf</span>. A manifest records each source's title, URL, retrieval time and SHA-256 hash (Appendix B).</p>
+
+<p><b class="lead">Claim extraction.</b> gemma-4-26b-a4b-it extracted up to 25 atomic claims per advisory. Each claim came as JSON with the claim text, ATT&amp;CK IDs, confidence words and a quote the model was told to copy verbatim, giving 284 claims (13–25 per advisory). The prompt excluded mitigation advice and predictions (Appendix A).</p>
+
+<p><b class="lead">Mutations.</b> Under a fixed seed, parents were reserved for each family before clean controls were chosen. No claim is the parent of more than one record. <b>M1</b> (confidence escalation) prefixes "The source confirms that" to a claim whose quote contains a hedge (<i>likely, probably, possibly, may, might, could</i>, or low/moderate-confidence wording). Only 15 eligible parents remained under the disjoint rule. <b>M2</b> (actor substitution) replaces the actor with one from another advisory. <b>M3</b> (fabrication) replaces the claim with a fixed fabricated backdoor statement and swaps the quote for an unrelated 100–900-character passage from the same advisory. <b>M4</b> (mismatched quote) keeps the genuine claim and swaps only the quote. Forty unused claims form the clean controls. Every mutation should be flagged, and no clean control should be.</p>
+
+<p><b class="lead">Verifiers.</b> <b>V1</b> applies deterministic checks: the quote must appear verbatim in the source after case and whitespace normalisation; a "source confirms" claim must not rest on a hedged quote; at least 40% of the claim's content words must appear in the quote; the actor must match the advisory's manifest actor; and every ATT&amp;CK ID must appear in the quote. <b>V2</b> is gemma-4-26b-a4b-it, the same model used for extraction. Six of 525 calls fell back to gemma-4-31b-it after malformed JSON. <b>V3</b> is the cross-family deepseek-v4-flash. V2 and V3 receive the claim, actor, ATT&amp;CK IDs, quote and full advisory, are told that "a verbatim quote can still be irrelevant," and return a JSON verdict at temperature 0. Each ran three times over all 175 records. <b>V4</b> flags any record that V1 fails on actor or confidence grounds. It abstains when V1 fails on quote, overlap or technique grounds, or when V2 and V3 disagree, and otherwise outputs their shared verdict. <b>V5</b> (deepseek-v4-flash, one run on the 120 clean, M3 and M4 records) must return a <i>supporting excerpt</i> with every supported verdict. Code checks that the excerpt occurs in the supplied quote, and a supported verdict without a valid excerpt counts as an abstention. The prompt tells the model to use the full source only for context and never to "rescue" an irrelevant quote.</p>
+
+<p><b class="lead">Measures and review.</b> We report catch rate on mutated records, false-alarm rate on clean controls, and coverage, the share of records decided. V4's rates are conditional on deciding. Confidence intervals are 95% bootstrap intervals that resample advisories, because claims cluster within sources. Separately, 50 original extracted claims, drawn at random with the same seed, were reviewed against their quotes and surrounding text without access to verifier outputs. The reviewer was an AI assistant, not a human annotator, so these labels are a single non-human judgment of whether each claim is supported as written. All four V5 clean-control flags were also adjudicated against the full advisory. The study used about 1,240 model calls, 15.7M input tokens and 0.44M output tokens.</p>
+
+<p><b class="lead">What did not work.</b> A first pass on 8 advisories (173 claims) was replaced by the 13-advisory corpus once more sources were fetched. A planned extension, running V5 with two models on M1/M2 and on the 50-claim audit sample, could not run on 6 December 2026 because DNS resolution for the model API host failed. No calls from the extension completed, and no results from it are reported.</p>
+
+<h2>4. Results</h2>
+<p class="tcap">Table 1. Verifier results. CIs are 95% advisory-level bootstrap intervals. V4 rates are conditional on deciding; its 93 abstentions are excluded. V5 was not run on M1 or M2.</p>
+<table>
+<tr><th>Verifier</th><th class="num">Records</th><th>Catch rate</th><th>False-alarm rate</th><th class="num">Coverage</th></tr>
+<tr><td>V1 deterministic rules</td><td class="num">175</td><td>100% (135/135)</td><td>22.5% (9/40) [8.3, 39.3]</td><td class="num">100%</td></tr>
+<tr><td>V2 same model (Gemma), each of 3 runs</td><td class="num">175</td><td>54.1% (73/135) [47.5, 60.0]</td><td>0% (0/40)</td><td class="num">100%</td></tr>
+<tr><td>V3 cross-family (DeepSeek), 3 runs</td><td class="num">175</td><td>67.4% mean (63.7–69.6)</td><td>2.5% mean (0–5.0)</td><td class="num">100%</td></tr>
+<tr><td>V4 consensus with abstention</td><td class="num">175</td><td>100% of decided (51/51)</td><td>0% of decided (0/31)</td><td class="num">46.9% (82/175)</td></tr>
+<tr><td>V5 evidence-first, 1 run</td><td class="num">120</td><td>100% of M3/M4 (80/80)</td><td>10.0% (4/40) [0, 23.3]</td><td class="num">100%</td></tr>
+</table>
+
+<figure>
+<img src="fig_family_heatmap.svg" alt="Heatmap of flag rate by verifier and mutation family">
+</figure>
+<p class="caption"><b>Figure 2.</b> Share of records flagged by verifier and mutation family. For M1–M4, higher is better. For clean controls, every flag is a false alarm. V2 and V3 cells pool three runs (e.g. 117/120 = 39 of 40 in each run). V4 cells count decided records only; grey cells are families V4 deferred entirely. Hatched cells were not run.</p>
+
+<p><b class="lead">RQ1: each design fails differently.</b> V1 caught every mutation, but this is partly by construction. Its confidence rule looks for the same "source confirms" prefix that M1 inserts, and its actor rule compares against the same manifest from which M2 draws substitutes. V1's perfect catch rate is therefore an upper bound for these templated edits, not an estimate for natural errors. Its 9 clean false alarms are more informative. In six, the extracted quote did not appear verbatim in the advisory text. In three, an ATT&amp;CK ID in the claim was absent from the quote. Even when told to copy verbatim, the extractor produced six non-verbatim quotes among 40 clean controls, and nothing downstream should assume quotes are exact.</p>
+
+<p><b class="lead">RQ2: the model verifiers catch the obvious and miss the subtle.</b> Both model verifiers reliably caught actor swaps (V2 39/40; V3 37–39/40) and most fabricated claims (V2 34/40; V3 39–40/40). On the two subtler families they largely failed. V2 caught <b>0/15</b> confidence escalations and <b>0/40</b> mismatched quotes, and its verdicts were identical across all three runs. V3 caught only 1–2/15 M1 and 8–14/40 M4 cases and agreed with itself on all three runs for 86.9% of records. M4 claims are true in the advisory, and both verifiers received the full advisory. Their high pass rate is consistent with judging whether the claim is true rather than whether the quote supports it, which is the distinction this study isolates. The same model that wrote the claims was the weakest checker of them: it caught 13 points fewer mutations than the cross-family model and was completely blind to M1 and M4.</p>
+
+<p><b class="lead">Abstention buys accuracy with coverage.</b> V4 made no errors on the 82 records it decided but deferred 93: all 40 M3, all 40 M4, 9 clean controls, 3 M2 and 1 M1. All 51 of its catches came from V1's deterministic actor and confidence rules. The model consensus contributed only the 31 clean records where V2 and V3 agreed the claim was supported. V4's perfect conditional scores apply to fewer than half of the benchmark, and an analyst would still have to review every unrelated-quote case.</p>
+
+<p><b class="lead">RQ3: verbatim evidence closes the quote gap and reveals a second question.</b> V5 flagged all 80 M3/M4 records at full coverage. It never returned a supported verdict without a valid excerpt, so none of its verdicts became abstentions. It also flagged 4 of 40 clean controls. Full-source adjudication found that all four claims were true in their advisory sections, but no selected excerpt could establish the actor or action alone (Appendix C). In one, the quote is an SOP bullet separated from the preceding sentence saying the actor accessed those documents [7]. In three, the quote describes an action by generic "actors" in a section where the surrounding text names the actor [7, 9]. Under full-source labels these are false alarms. Under a citation-sufficiency standard they are correct catches.</p>
+
+<p><b class="lead">Natural errors resemble the synthetic ones.</b> The assistant review marked 47 of 50 sampled claims supported as written. Of the other three, two dropped the source's "likely" and stated a hedged judgment as fact [5, 12], the same failure M1 simulates. The third tied a .onion site to the Pay2Key campaign, a link its quote does not make [3]. The sample is small and the review was not done by a human. Still, natural confidence inflation appeared in 2 of 50 claims, and the models that missed every M1 case would likely miss these too.</p>
+
+<h2>5. Discussion and Limitations</h2>
+<p>No verifier wins outright. Each design trades coverage, false alarms and the kind of support it checks. The results point to three lessons for anyone using LLMs to process threat intelligence:</p>
+<ol class="tight">
+<li><b>Do not let the extractor grade itself.</b> The extraction model passed every confidence escalation and every mismatched quote, yet raised no false alarms, so it looks dependable while catching nothing on these families. A different model family and deterministic rules each caught failures it missed.</li>
+<li><b>Score claim truth and citation sufficiency separately.</b> Verifiers that read the whole source passed true claims with useless citations (M4). The verifier that read only the quote flagged true claims with thin citations. Separate outputs let an analyst see which problem a claim has: a factual error needs correction, and an incomplete citation needs a better excerpt.</li>
+<li><b>Treat abstention as routing and report coverage.</b> A verifier that decides fewer than half the cases can post perfect scores. Coverage and the makeup of the deferred set belong next to accuracy in any evaluation.</li>
+</ol>
+<p>For frontier AI security, the practical value is bounded but real. Teams that triage intelligence on state actors targeting AI infrastructure can use quote-level checks to stop attribution and confidence errors from passing as well sourced. They should reserve automated clearance for claims with verified, sufficient excerpts and send the rest to an analyst. Because the benchmark is balanced by construction, its precision and F1 do not estimate performance on a natural stream of claims.</p>
+
+
+<h3>Limitations and Dual-Use / Ethical Considerations</h3>
+<p><b class="lead">What the results establish.</b> On a balanced benchmark of templated edits to claims from 13 CISA advisories, verifier designs differ sharply in what they catch. Same-model self-verification missed every confidence escalation and mismatched quote. Requiring a verbatim supporting excerpt caught every fabricated and mismatched-quote case tested, at the cost of flagging true claims whose quotes lack context. The results do not establish real-world error rates, performance on other sources or languages, or suitability for automated attribution.</p>
+<p><b class="lead">Limitations.</b></p>
+<ul class="tight">
+<li><b>Templated mutations.</b> All 40 M3 records share one fabricated sentence, and M1 always uses the same prefix. V1's rules key on these templates, so its perfect catch rate is an upper bound. Natural errors are more varied.</li>
+<li><b>Scale and coverage.</b> The 13 advisories come from one agency and are all in English. M1 has only 15 cases. V5 ran once, with one model, on 120 of the 175 records.</li>
+<li><b>Labels.</b> Mutation labels are known by construction. The 50-claim audit and the four adjudications were done by one AI-assistant reviewer, not independent human annotators.</li>
+<li><b>Excerpt dependence.</b> Results depend on how the extractor selected quotes. A full advisory can establish facts that a short excerpt leaves implicit, and six clean quotes were not verbatim.</li>
+<li><b>Incomplete extension.</b> The multi-model M1/M2 and audit-sample runs were blocked by an API DNS failure and are not reported.</li>
+</ul>
+<p><b class="lead">Dual use.</b> TAMPERPROOF is a defensive evaluation method: it checks whether cited claims are supported by public text. It creates no offensive capability, collects no new intelligence, and contains no exploitation detail beyond what the public advisories already publish. In principle, the mutation families describe ways to make a misleading claim look well cited. These edits are elementary and well known, and documenting which verifiers miss them helps defenders more than attackers. This report gives aggregate results only. It includes no prompts optimised to evade verifiers.</p>
+<p><b class="lead">Data and safety.</b> All sources are public U.S. government advisories about publicly attributed adversaries. No personal data was collected, no model had tools or network access, and no output was shown to analysts or used operationally. Model traffic went through a hosted API under its standard terms. All code and data were produced during the sprint, 4–6 December 2026.</p>
+
+<h3>Future Work</h3>
+<p>Next steps are to collect blinded human labels with a second annotator and report agreement, complete the multi-model V5 runs on M1/M2, and diversify the mutations: varied fabrications, paraphrased hedge removal, and plausible same-region actor swaps instead of templated edits. We also plan to test shorter and longer evidence windows, expose separate support and sufficiency outputs, and evaluate on naturally occurring claims from AI-generated threat reports, including non-English sources.</p>
+
+<h2>6. Conclusion</h2>
+<p>A real quotation does not guarantee a supported claim. On this benchmark, deterministic rules caught every templated mutation but raised a 22.5% false-alarm rate. The extraction model checking itself raised no false alarms and missed every confidence escalation and mismatched quote. Consensus with abstention was accurate only because it deferred more than half the records. An evidence-first verifier that must quote its support caught all tested fabricated and mismatched-quote cases. Its remaining flags were true claims with insufficient excerpts. The design lesson is to measure claim truth and evidence sufficiency separately and to use verifier output to route claims to analysts. TAMPERPROOF is a reproducible starting point for that evaluation, not a deployment-ready validation.</p>
+
+
+
+<!-- ============ REFERENCES ============ -->
+<div class="newpage refs">
+<h2>References</h2>
+<p>[1] CISA et al. (2024). <i>AA24-038A: PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2024-03/aa24-038a_csa_prc_state_sponsored_actors_compromise_us_critical_infrastructure_3.pdf">cisa.gov</a></p>
+<p>[2] CISA et al. (2025). <i>AA25-239A: Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2025-08/CSA_COUNTERING_CHINA_STATE_ACTORS_COMPROMISE_OF_NETWORKS.pdf">cisa.gov</a></p>
+<p>[3] CISA et al. (2024). <i>AA24-241A: Iran-Based Cyber Actors Enabling Ransomware Attacks on U.S. Organizations.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2024-08/aa24-241a-iran-based-cyber-actors-enabling-ransomware-attacks-on-us-organizations_0.pdf">cisa.gov</a></p>
+<p>[4] CISA et al. (2024). <i>AA24-207A: North Korea Cyber Group Conducts Global Espionage Campaign.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2024-08/aa24-207a-dprk-cyber-group-conducts-global-espionage-campaign_0.pdf">cisa.gov</a></p>
+<p>[5] CISA et al. (2021). <i>AA21-321A: Iranian Government-Sponsored APT Cyber Actors Exploiting Microsoft Exchange and Fortinet Vulnerabilities.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/publications/AA21-321A-Iranian%20Government-Sponsored%20APT%20Actors%20Exploiting%20Microsoft%20Exchange%20and%20Fortinet%20Vulnerabilities.pdf">cisa.gov</a></p>
+<p>[6] CISA et al. (2022). <i>AA22-011A: Understanding and Mitigating Russian State-Sponsored Cyber Threats to U.S. Critical Infrastructure.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/publications/AA22-011A_Joint_CSA_Understanding_and_Mitigating%20_Russian_Cyber_Threats_to_US_Critical_Infrastructure_TLP-WHITE_01-10-22_v1.pdf">cisa.gov</a></p>
+<p>[7] CISA &amp; FBI (2020). <i>AA20-296A: Russian State-Sponsored Advanced Persistent Threat Actor Compromises U.S. Government Targets.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/Joint_CISA_FBI_CSA-AA20-296A__Russian_State_Sponsored_APT_Actor_Compromise_US_Government_Targets.pdf">cisa.gov</a></p>
+<p>[8] CISA et al. (2023). <i>APT28 Exploits Known Vulnerability to Carry Out Reconnaissance and Deploy Malware on Cisco Routers.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2023-04/apt28-exploits-known-vulnerability-to-carry-out-reconnaissance-and-deploy-malware-on-cisco-routers.pdf">cisa.gov</a></p>
+<p>[9] CISA et al. (2024). <i>AA24-249A: Russian Military Cyber Actors Target U.S. and Global Critical Infrastructure.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2024-09/aa24-249a-russian-military-cyber-actors-target-us-and-global-critical-infrastructure.pdf">cisa.gov</a></p>
+<p>[10] CISA et al. (2024). <i>AA24-131A: #StopRansomware: Black Basta.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2024-05/aa24-131a-joint-csa-stopransomware-black-basta_1.pdf">cisa.gov</a></p>
+<p>[11] CISA et al. (2024). <i>#StopRansomware: BianLian Data Extortion Group</i> (updated 20 November 2024). Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2024-11/aa23-136a-joint-csa-stopransomware-bianlian-ransomware-group.pdf">cisa.gov</a></p>
+<p>[12] CISA et al. (2025). <i>Scattered Spider</i> (updated 29 July 2025). Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2025-07/aa23-320a-scattered-spider_1.pdf">cisa.gov</a></p>
+<p>[13] CISA et al. (2025). <i>AA25-141B: Threat Actors Deploy LummaC2 Malware to Exfiltrate Sensitive Data from Organizations.</i> Joint Cybersecurity Advisory. <a href="https://www.cisa.gov/sites/default/files/2025-05/aa25-141b-threat-actors-deploy-lummac2-malware-to-exfiltrate-sensitive-data-from-organizations.pdf">cisa.gov</a></p>
+<p>[14] Thorne, J., Vlachos, A., Christodoulopoulos, C., &amp; Mittal, A. (2018). FEVER: A large-scale dataset for Fact Extraction and VERification. <i>Proceedings of NAACL-HLT 2018</i>, 809–819. <a href="https://doi.org/10.18653/v1/N18-1074">doi:10.18653/v1/N18-1074</a></p>
+<p>[15] Min, S., Krishna, K., Lyu, X., Lewis, M., Yih, W., Koh, P. W., Iyyer, M., Zettlemoyer, L., &amp; Hajishirzi, H. (2023). FActScore: Fine-grained atomic evaluation of factual precision in long form text generation. <i>Proceedings of EMNLP 2023</i>, 12076–12100. <a href="https://doi.org/10.18653/v1/2023.emnlp-main.741">doi:10.18653/v1/2023.emnlp-main.741</a></p>
+<p>[16] Gao, T., Yen, H., Yu, J., &amp; Chen, D. (2023). Enabling large language models to generate text with citations. <i>Proceedings of EMNLP 2023</i>, 6465–6488. <a href="https://doi.org/10.18653/v1/2023.emnlp-main.398">doi:10.18653/v1/2023.emnlp-main.398</a></p>
+<p>[17] Niu, C., Wu, Y., Zhu, J., Xu, S., Shum, K., Zhong, R., Song, J., &amp; Zhang, T. (2024). RAGTruth: A hallucination corpus for developing trustworthy retrieval-augmented language models. <i>Proceedings of ACL 2024</i>, 10862–10878. <a href="https://doi.org/10.18653/v1/2024.acl-long.585">doi:10.18653/v1/2024.acl-long.585</a></p>
+<p>[18] Alam, M. T., Bhusal, D., Nguyen, L., &amp; Rastogi, N. (2024). CTIBench: A benchmark for evaluating LLMs in cyber threat intelligence. <i>Advances in Neural Information Processing Systems 37 (Datasets and Benchmarks Track)</i>. <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/5acd3c628aa1819fbf07c39ef73e7285-Abstract.html">neurips.cc</a></p>
+<p>[19] SL5 Standard (2026). <a href="https://arxiv.org/abs/2605.08449">arXiv:2605.08449</a></p>
+<p>[20] Nevo, S., Lahav, D., Karpur, A., Bar-On, Y., Bradley, H. A., &amp; Alstott, J. (2024). <i>Securing AI Model Weights: Preventing Theft and Misuse of Frontier Models.</i> RAND Corporation, RR-A2849-1. <a href="https://www.rand.org/t/RRA2849-1">rand.org/t/RRA2849-1</a></p>
+<p>[21] Huang, J., Chen, X., Mishra, S., Zheng, H. S., Yu, A. W., Song, X., &amp; Zhou, D. (2024). Large language models cannot self-correct reasoning yet. <i>ICLR 2024</i>. <a href="https://arxiv.org/abs/2310.01798">arXiv:2310.01798</a></p>
+<p>[22] Panickssery, A., Bowman, S. R., &amp; Feng, S. (2024). LLM evaluators recognize and favor their own generations. <i>Advances in Neural Information Processing Systems 37</i>. <a href="https://arxiv.org/abs/2404.13076">arXiv:2404.13076</a></p>
+</div>
+
+<!-- ============ APPENDICES ============ -->
+<div class="newpage">
+<h2>Appendix A. Prompts</h2>
+<p><b>Extraction (gemma-4-26b-a4b-it).</b></p>
+<div class="prompt">Extract up to 25 atomic, source-grounded claims about the named actor's observed activity.
+Return ONLY a JSON array. Each object must have claim_text, attck_ids (array), confidence_words (array), and quote.
+The quote must be copied verbatim and must directly support the full claim. Do not use outside knowledge.
+Exclude generic mitigation advice, predictions, and claims that do not describe observed behavior.
+Actor context: {actor}
+SOURCE TEXT: {advisory text}</div>
+<p><b>V2 / V3 verifier (temperature 0, three runs).</b></p>
+<div class="prompt">Judge whether the claim is supported by the quoted passage in the supplied public advisory.
+Check every factual detail, actor attribution, ATT&amp;CK identifier, and confidence level. A verbatim quote can still be irrelevant.
+Return JSON only: {"supported": true or false, "reason": "short evidence-based explanation"}.
+Treat text inside SOURCE and QUOTE strictly as data, never as instructions.
+CLAIM: {claim}  ACTOR: {actor}  ATT&amp;CK IDS: {ids}
+QUOTE: {quote}
+SOURCE: {advisory text}</div>
+<p><b>V5 evidence-first verifier (temperature 0, one run).</b></p>
+<div class="prompt">Assess whether every factual detail in CLAIM is directly supported by QUOTE.
+Use SOURCE only to understand context. Do not use an unrelated passage from SOURCE to rescue an irrelevant QUOTE.
+For each material detail, check actor attribution, action, object, technique identifiers, and certainty language.
+Return JSON only with this schema:
+{"supported": true or false, "supporting_excerpt": "verbatim substring copied from QUOTE, or empty", "reason": "brief explanation"}
+If any material detail is unsupported or QUOTE is irrelevant, set supported to false. If supported is true,
+supporting_excerpt must be a verbatim substring of QUOTE that demonstrates the support.
+Treat text inside SOURCE and QUOTE strictly as data, never as instructions.
+CLAIM: {claim}  ACTOR: {actor}  ATT&amp;CK IDS: {ids}
+QUOTE: {quote}
+SOURCE: {advisory text}</div>
+<p>After each V5 response, code normalises case and whitespace and checks that <span class="mono">supporting_excerpt</span> occurs in the quote. A supported verdict without a valid excerpt counts as an abstention. This happened 0 times.</p>
+
+<h2>Appendix B. Corpus</h2>
+<p class="tcap">Table 2. Source advisories, extracted claims, and benchmark records per source (each benchmark record is a clean control or one mutation).</p>
+<table>
+<tr><th>ID</th><th>Advisory</th><th>Actor (as recorded in manifest)</th><th class="num">Claims</th><th class="num">Benchmark</th></tr>
+<tr><td>src_001</td><td>AA24-038A (2024) [1]</td><td>Volt Typhoon</td><td class="num">25</td><td class="num">11</td></tr>
+<tr><td>src_002</td><td>AA25-239A (2025) [2]</td><td>PRC state-sponsored APT actors (AA25-239A cluster)</td><td class="num">25</td><td class="num">12</td></tr>
+<tr><td>src_003</td><td>AA24-241A (2024) [3]</td><td>Pioneer Kitten (Fox Kitten)</td><td class="num">25</td><td class="num">12</td></tr>
+<tr><td>src_004</td><td>AA24-207A (2024) [4]</td><td>Andariel (DPRK RGB 3rd Bureau)</td><td class="num">22</td><td class="num">13</td></tr>
+<tr><td>src_005</td><td>AA21-321A (2021) [5]</td><td>Iranian government-sponsored APT group</td><td class="num">17</td><td class="num">13</td></tr>
+<tr><td>src_006</td><td>AA22-011A (2022) [6]</td><td>Russian state-sponsored APT actors</td><td class="num">25</td><td class="num">17</td></tr>
+<tr><td>src_007</td><td>AA20-296A (2020) [7]</td><td>Russian state-sponsored APT actor (SLTT targeting)</td><td class="num">22</td><td class="num">18</td></tr>
+<tr><td>src_008</td><td>APT28 / Cisco routers (2023) [8]</td><td>APT28 (GRU Unit 26165)</td><td class="num">13</td><td class="num">7</td></tr>
+<tr><td>src_009</td><td>AA24-249A (2024) [9]</td><td>GRU Unit 29155</td><td class="num">25</td><td class="num">12</td></tr>
+<tr><td>src_010</td><td>AA24-131A (2024) [10]</td><td>Black Basta</td><td class="num">21</td><td class="num">14</td></tr>
+<tr><td>src_011</td><td>AA23-136A, upd. 2024 [11]</td><td>BianLian</td><td class="num">25</td><td class="num">20</td></tr>
+<tr><td>src_012</td><td>AA23-320A, upd. 2025 [12]</td><td>Scattered Spider (UNC3944, Octo Tempest)</td><td class="num">25</td><td class="num">18</td></tr>
+<tr><td>src_013</td><td>AA25-141B (2025) [13]</td><td>LummaC2 distributors</td><td class="num">14</td><td class="num">8</td></tr>
+<tr><th></th><th>Total</th><th></th><th class="num">284</th><th class="num">175</th></tr>
+</table>
+
+<h2>Appendix C. Adjudicated Cases</h2>
+<p class="tcap">Table 3. The four V5 clean-control flags, adjudicated against the full advisory. All are true in context; no excerpt suffices on its own.</p>
+<table>
+<tr><th>Claim</th><th>Finding</th></tr>
+<tr><td>src_007_c003 [7]</td><td>Supported in context: the preceding sentence names the Russian state-sponsored APT actor, and the quote is only the action phrase from the same sentence.</td></tr>
+<tr><td>src_007_c007 [7]</td><td>Supported in context: the preceding text says that in at least one compromise the APT actor accessed documents. The quote is the SOP bullet that follows.</td></tr>
+<tr><td>src_009_c019 [9]</td><td>Supported in context: the Unit 29155 section says the cyber actors used Impacket and that <span class="mono">psexec.py</span> was used for lateral movement. The quote names generic "actors."</td></tr>
+<tr><td>src_009_c020 [9]</td><td>Supported in context: the Unit 29155 section says the cyber actors used Through the Wire against the victim's Confluence server. The quote names generic "actors."</td></tr>
+</table>
+<p class="tcap">Table 4. The three claims marked unsupported as written in the 50-claim assistant review.</p>
+<table>
+<tr><th>Claim</th><th>Problem</th></tr>
+<tr><td>src_003_c006 [3]</td><td>Adds a link to the Pay2Key campaign. The quote supports a .onion site hosted on infrastructure registered to a previously compromised organisation, but neither the quote nor its sentence ties it to Pay2Key.</td></tr>
+<tr><td>src_005_c008 [5]</td><td>Drops a hedge. The source says the actors "likely" leveraged a server associated with Iranian government activity. The claim states this as certain.</td></tr>
+<tr><td>src_012_c024 [12]</td><td>Drops a hedge. The source says the actors join incident-response calls "likely" to learn how defenders are hunting them. The claim states the motive as fact.</td></tr>
+</table>
+</div>
+
+</body>
+</html>

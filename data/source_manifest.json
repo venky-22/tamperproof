@@ -1,0 +1,132 @@
+[
+  {
+    "source_id": "src_001",
+    "filename": "src_001.txt",
+    "actor": "Volt Typhoon",
+    "url": "https://www.cisa.gov/sites/default/files/2024-03/aa24-038a_csa_prc_state_sponsored_actors_compromise_us_critical_infrastructure_3.pdf",
+    "source_title": "AA24-038A: PRC State-Sponsored Actors Compromise U.S. Critical Infrastructure",
+    "retrieved_at": "2026-12-04T14:13:35.841180+00:00",
+    "sha256": "f90e5d955b131306453a7c2ced1efcf0618d3e0dfd6c6c181262319fab63339b",
+    "page_count": 45
+  },
+  {
+    "source_id": "src_002",
+    "filename": "src_002.txt",
+    "actor": "PRC state-sponsored APT actors (AA25-239A cluster; industry aliases include Salt Typhoon)",
+    "url": "https://www.cisa.gov/sites/default/files/2025-08/CSA_COUNTERING_CHINA_STATE_ACTORS_COMPROMISE_OF_NETWORKS.pdf",
+    "source_title": "AA25-239A: Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide",
+    "retrieved_at": "2026-12-04T14:13:37.272719+00:00",
+    "sha256": "210a94685f8e03fe635d46e71bfee110c3dafaefaa7fc84a0484c3f28bab37de",
+    "page_count": 38
+  },
+  {
+    "source_id": "src_003",
+    "filename": "src_003.txt",
+    "actor": "Pioneer Kitten (also known as Fox Kitten)",
+    "url": "https://www.cisa.gov/sites/default/files/2024-08/aa24-241a-iran-based-cyber-actors-enabling-ransomware-attacks-on-us-organizations_0.pdf",
+    "source_title": "AA24-241A: Iran-Based Cyber Actors Enabling Ransomware Attacks",
+    "retrieved_at": "2026-12-04T14:13:37.846604+00:00",
+    "sha256": "8158ec331c7190b72e72cb30a76266af91613a08c0256f0e3e5afaeb9a13c372",
+    "page_count": 13
+  },
+  {
+    "source_id": "src_004",
+    "filename": "src_004.txt",
+    "actor": "Andariel (DPRK state-sponsored RGB 3rd Bureau group)",
+    "url": "https://www.cisa.gov/sites/default/files/2024-08/aa24-207a-dprk-cyber-group-conducts-global-espionage-campaign_0.pdf",
+    "source_title": "AA24-207A: North Korea Cyber Group Conducts Global Espionage Campaign",
+    "retrieved_at": "2026-12-04T14:13:39.097469+00:00",
+    "sha256": "4688aee0d07f78ec8e46f58a7e4bfc2658f6d1af00cd405d4c9755a5cb1855bd",
+    "page_count": 30
+  },
+  {
+    "source_id": "src_005",
+    "filename": "src_005.txt",
+    "actor": "Iranian government-sponsored APT group (AA21-321A)",
+    "url": "https://www.cisa.gov/sites/default/files/publications/AA21-321A-Iranian%20Government-Sponsored%20APT%20Actors%20Exploiting%20Microsoft%20Exchange%20and%20Fortinet%20Vulnerabilities.pdf",
+    "source_title": "AA21-321A: Iranian Government-Sponsored APT Cyber Actors",
+    "retrieved_at": "2026-12-04T14:13:39.827041+00:00",
+    "sha256": "52ecc8d707596bc4e43f9f8dc0bc8a09e0ea10b191ff81f9271693b096e23ffc",
+    "page_count": 10
+  },
+  {
+    "source_id": "src_006",
+    "filename": "src_006.txt",
+    "actor": "Russian state-sponsored APT actors",
+    "url": "https://www.cisa.gov/sites/default/files/publications/AA22-011A_Joint_CSA_Understanding_and_Mitigating%20_Russian_Cyber_Threats_to_US_Critical_Infrastructure_TLP-WHITE_01-10-22_v1.pdf",
+    "source_title": "AA22-011A: Understanding and Mitigating Russian Cyber Threats",
+    "retrieved_at": "2026-12-04T14:13:40.373019+00:00",
+    "sha256": "1204d58fd1995d1eaa137887e5d11bb41fa91b60d3fc105d45379a3ac582094f",
+    "page_count": 12
+  },
+  {
+    "source_id": "src_007",
+    "filename": "src_007.txt",
+    "actor": "Russian state-sponsored APT actor targeting U.S. state, local, tribal, and territorial governments",
+    "url": "https://www.cisa.gov/sites/default/files/Joint_CISA_FBI_CSA-AA20-296A__Russian_State_Sponsored_APT_Actor_Compromise_US_Government_Targets.pdf",
+    "source_title": "AA20-296A: Russian State-Sponsored APT Actor Compromise of U.S. Government Targets",
+    "retrieved_at": "2026-12-04T14:13:41.086676+00:00",
+    "sha256": "ac5a2b1f31ae9dadfb3a5c64fe72da066838e3a1aa4a3eb5db43d6763eb884f6",
+    "page_count": 9
+  },
+  {
+    "source_id": "src_008",
+    "filename": "src_008.txt",
+    "actor": "APT28 (Russian GRU Unit 26165)",
+    "url": "https://www.cisa.gov/sites/default/files/2023-04/apt28-exploits-known-vulnerability-to-carry-out-reconnaissance-and-deploy-malware-on-cisco-routers.pdf",
+    "source_title": "APT28 Exploits Known Vulnerability to Carry Out Reconnaissance and Deploy Malware",
+    "retrieved_at": "2026-12-04T14:13:41.412011+00:00",
+    "sha256": "c3c4ea48cef9583c1a391f4b70c4d3939324b0089158ef8d251d9afb4d559c84",
+    "page_count": 6
+  },
+  {
+    "source_id": "src_009",
+    "filename": "src_009.txt",
+    "actor": "GRU Unit 29155 (Russian military cyber actors)",
+    "url": "https://www.cisa.gov/sites/default/files/2024-09/aa24-249a-russian-military-cyber-actors-target-us-and-global-critical-infrastructure.pdf",
+    "source_title": "AA24-249A: Russian Military Cyber Actors Target U.S. and Global Critical Infrastructure",
+    "retrieved_at": "2026-12-05T02:07:37.763573+00:00",
+    "sha256": "e5146e766c9264d6d2e651ce62f36243aa4b129021b05641de6c9c74515bdd66",
+    "page_count": 36
+  },
+  {
+    "source_id": "src_010",
+    "filename": "src_010.txt",
+    "actor": "Black Basta ransomware group",
+    "url": "https://www.cisa.gov/sites/default/files/2024-05/aa24-131a-joint-csa-stopransomware-black-basta_1.pdf",
+    "source_title": "AA24-131A: #StopRansomware: Black Basta",
+    "retrieved_at": "2026-12-05T02:07:38.620716+00:00",
+    "sha256": "0a9b0d2ff1a3e47654f5ff9e0a0398d65515a8e0237e7434c15974c0514b92f7",
+    "page_count": 17
+  },
+  {
+    "source_id": "src_011",
+    "filename": "src_011.txt",
+    "actor": "BianLian data extortion group",
+    "url": "https://www.cisa.gov/sites/default/files/2024-11/aa23-136a-joint-csa-stopransomware-bianlian-ransomware-group.pdf",
+    "source_title": "AA23-136A: #StopRansomware: BianLian Data Extortion Group",
+    "retrieved_at": "2026-12-05T02:07:39.584626+00:00",
+    "sha256": "13310d72b9954f9086e8bc33a2430d165c90d2f581c104e487ca1171b076493c",
+    "page_count": 23
+  },
+  {
+    "source_id": "src_012",
+    "filename": "src_012.txt",
+    "actor": "Scattered Spider (also known as UNC3944, Scatter Swine, Oktapus, Octo Tempest, Storm-0875, and Muddled Libra)",
+    "url": "https://www.cisa.gov/sites/default/files/2025-07/aa23-320a-scattered-spider_1.pdf",
+    "source_title": "AA23-320A: Scattered Spider",
+    "retrieved_at": "2026-12-05T02:07:40.628636+00:00",
+    "sha256": "9bd8dbac5649bd36ae0303f0c61ca8026098d2877d89a1399cdfa83f35e742fd",
+    "page_count": 17
+  },
+  {
+    "source_id": "src_013",
+    "filename": "src_013.txt",
+    "actor": "Threat actors deploying LummaC2 information stealer malware",
+    "url": "https://www.cisa.gov/sites/default/files/2025-05/aa25-141b-threat-actors-deploy-lummac2-malware-to-exfiltrate-sensitive-data-from-organizations.pdf",
+    "source_title": "AA25-141B: Threat Actors Deploy LummaC2 Malware to Exfiltrate Sensitive Data from Organizations",
+    "retrieved_at": "2026-12-05T02:07:41.587493+00:00",
+    "sha256": "0212ef53f010826929ddabc6044aceadf8200cd2265b067968bc90979d9cb869",
+    "page_count": 14
+  }
+]

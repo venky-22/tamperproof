@@ -1,0 +1,179 @@
+{
+  "status": "assistant_audit_complete_false_alarm_adjudicated_extended_inference_blocked_dns",
+  "date": "2026-12-05",
+  "attempts": [
+    {
+      "stage": "models",
+      "result": "failed",
+      "reason": "DNS resolution unavailable for configured API host"
+    },
+    {
+      "stage": "fetch",
+      "result": "failed",
+      "reason": "DNS resolution unavailable for CISA source host"
+    },
+    {
+      "stage": "all",
+      "result": "failed",
+      "reason": "Stopped at model listing before extraction or inference"
+    },
+    {
+      "stage": "models",
+      "result": "success",
+      "models_listed": 9
+    },
+    {
+      "stage": "fetch",
+      "result": "success",
+      "sources_fetched": 8
+    },
+    {
+      "stage": "verify",
+      "result": "success",
+      "claims": 173,
+      "runs_per_verifier": 3,
+      "models": {
+        "extractor": "gemma-4-26b-a4b-it",
+        "self_verifier": "gemma-4-26b-a4b-it",
+        "cross_family_verifier": "deepseek-v4-flash"
+      }
+    },
+    {
+      "stage": "evaluate",
+      "result": "success",
+      "report": "data/results.json",
+      "chart_generated": false
+    },
+    {
+      "stage": "fetch",
+      "result": "success",
+      "sources_added": 5,
+      "total_sources": 13
+    },
+    {
+      "stage": "extract",
+      "result": "success",
+      "claims": 284
+    },
+    {
+      "stage": "mutate",
+      "result": "success",
+      "benchmark_claims": 175,
+      "mutation_counts": {
+        "M3": 40,
+        "clean": 40,
+        "M2": 40,
+        "M4": 40,
+        "M1": 15
+      }
+    },
+    {
+      "stage": "verify",
+      "result": "success",
+      "runs_per_verifier": 3,
+      "verdict_rows": 1750
+    },
+    {
+      "stage": "evaluate",
+      "result": "success",
+      "report": "data/results.json",
+      "chart_generated": false,
+      "manual_audit_labels_pending": true
+    },
+    {
+      "stage": "evidence_first",
+      "result": "success",
+      "verifier": "V5",
+      "claims_evaluated": 120,
+      "subset": {
+        "clean": 40,
+        "M3": 40,
+        "M4": 40
+      },
+      "model": "deepseek-v4-flash",
+      "human_audit_labels_pending": true
+    },
+    {
+      "stage": "evaluate",
+      "result": "success",
+      "report": "data/results.json",
+      "verifier_included": "V5",
+      "chart_generated": false,
+      "manual_audit_labels_pending": true
+    },
+    {
+      "stage": "manual_audit",
+      "result": "success",
+      "claims_reviewed": 50,
+      "supported": 47,
+      "unsupported_as_written": 3,
+      "reviewer": "Codex (AI assistant)",
+      "human_validation_pending": true
+    },
+    {
+      "stage": "evidence_extended",
+      "date": "2026-12-06",
+      "result": "failed",
+      "reason": "DNS resolution unavailable for configured model API host; no inference calls completed",
+      "planned_stages": [
+        "evidence_extended",
+        "audit_sample"
+      ]
+    },
+    {
+      "stage": "v5_false_alarm_adjudication",
+      "date": "2026-12-06",
+      "result": "success",
+      "claims_reviewed": 4,
+      "supported_in_full_advisory_context": 4,
+      "quote_sufficient_alone": 0
+    }
+  ],
+  "inference_calls_completed": 1238,
+  "experiment_results_generated": true,
+  "secrets_written_to_project": false,
+  "active_run": {
+    "stage": "complete",
+    "sources": 13,
+    "clean_claims": 284,
+    "benchmark_claims": 175,
+    "mutation_counts": {
+      "M3": 40,
+      "clean": 40,
+      "M2": 40,
+      "M4": 40,
+      "M1": 15
+    },
+    "extractor_model": "gemma-4-26b-a4b-it",
+    "self_verifier_model": "gemma-4-26b-a4b-it",
+    "cross_family_verifier_model": "deepseek-v4-flash",
+    "fallback_models": [
+      "gemma-4-31b-it",
+      "qwen3.8-27b"
+    ],
+    "runs_per_verifier": 3,
+    "logged_api_calls": 1238,
+    "verdict_rows": 1870,
+    "evaluation_report": "data/results.json",
+    "chart_generated": false,
+    "manual_audit_labels_pending": false,
+    "baseline_snapshot": "data/baseline_initial",
+    "evidence_first_verifier": "V5",
+    "evidence_first_claims": 120,
+    "evidence_first_model": "deepseek-v4-flash",
+    "report": "REPORT.md",
+    "assistant_audit_complete": true,
+    "assistant_audit_reviewed": 50,
+    "assistant_audit_supported": 47,
+    "assistant_audit_unsupported": 3,
+    "independent_human_validation_pending": true,
+    "v5_false_alarm_adjudication": {
+      "reviewed": 4,
+      "supported_in_full_context": 4
+    },
+    "extended_inference_status": "blocked_dns",
+    "extended_inference_date": "2026-12-06",
+    "extended_inference_completed": 0,
+    "separate_human_review_pending": true
+  }
+}
